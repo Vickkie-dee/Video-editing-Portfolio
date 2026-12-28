@@ -597,7 +597,7 @@
   @media (max-width: 900px) { .svc.wide .svc-tags, .svc.wide .wide-body { flex: 0 0 auto; } .svc.wide .svc-tags li { padding: 6px 12px; } }
 
   /* ===== Simplified: solid green only on headlines and footer; everything else back to neutral ===== */
-  :root { --green: #3DDC84; --green-deep: #0E6B3A; }
+  :root { --green: #3DDC84; ; }
   @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --green: #0B7A43; --bg: #FFFFFF; } }
   :root[data-theme="light"] { --green: #0B7A43; --bg: #FFFFFF; }
   body { background: var(--bg); }
@@ -634,3 +634,27 @@
   footer.site-foot { background: var(--green-deep); color: #fff; }
   .site-foot::before { display: none; }
   .foot-cta { color: var(--green-deep); background: #fff; }
+
+  /* ===== Services as editing rows with live clips; dark green #0E2B22 ===== */
+  :root { --green: #8FE0BE; --green-deep: #0E2B22; }
+  @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --green: #0E2B22; } }
+  :root[data-theme="light"] { --green: #0E2B22; }
+  footer.site-foot { background: #0E2B22; }
+  .foot-cta { color: #0E2B22; }
+  .edit-list { border-top: 1px solid var(--line); }
+  .edit-row { display: grid; grid-template-columns: 280px minmax(0, 1fr) auto; align-items: center; gap: 28px; padding: 26px 4px; border-bottom: 1px solid var(--line); }
+  .edit-vid { display: flex; justify-content: center; }
+  .edit-frame { position: relative; aspect-ratio: var(--ar); height: 240px; max-width: 100%; border-radius: 16px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); }
+  .edit-frame[style*="16 / 9"] { height: auto; width: 100%; }
+  .edit-frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .edit-ar { position: absolute; left: 8px; bottom: 8px; font: 500 0.7rem var(--font-mono); letter-spacing: 0.06em; padding: 3px 8px; border-radius: 999px; background: rgba(0,0,0,0.6); color: #fff; }
+  .edit-text h3 { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.6rem, 3.4vw, 2.6rem); line-height: 1.05; letter-spacing: -0.01em; }
+  .edit-text p { margin-top: 10px; color: var(--muted); font-size: 1.05rem; max-width: 46ch; }
+  .edit-tag { white-space: nowrap; font-size: 0.92rem; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); }
+  @media (max-width: 800px) {
+    .edit-row { grid-template-columns: 150px minmax(0, 1fr); gap: 16px 18px; padding: 20px 0; }
+    .edit-frame { height: 200px; }
+    .edit-frame[style*="16 / 9"] { width: 100%; }
+    .edit-tag { grid-column: 2; justify-self: start; }
+    .edit-text p { font-size: 0.95rem; }
+  }
