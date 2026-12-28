@@ -6,7 +6,7 @@ To preview, open `index.html` in a browser. To host it, turn on GitHub Pages (Se
 
 ## Pages
 
-- `index.html`: home page (hero video loop, portfolio player with two buttons, services, process, reviews, contact)
+- `index.html`: home page (hero video loop, portfolio player with filters and a playlist, services, process, reviews, contact)
 - `video-editing.html`: the video editing portfolio, with filters and search
 - `styles.css`: shared styling
 - `assets/thumbs/`: video thumbnails
