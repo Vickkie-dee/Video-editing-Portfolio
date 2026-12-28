@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap">
 <link rel="stylesheet" href="styles.css">
 <title>Victory Idiake Portfolio</title>
-<meta name="description" content="Victory Idiake: video editor. Short-form, long-form and podcast video editing.">
+<meta name="description" content="Victory Idiake: video editor and AI video producer. Short-form, long-form, podcasts and AI-generated video.">
 </head>
 <body>
 <header class="site-header">
@@ -37,15 +37,15 @@
     <button class="hv-toggle" id="hv-toggle" type="button" aria-label="Pause background video"><svg id="hv-pause-ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><svg id="hv-play-ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" hidden><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
     <div class="wrap hv-content">
       <span class="status"><i></i>Booking projects this quarter: events, launches, campaigns</span>
-      <p class="hero-kicker">Video editor</p>
+      <p class="hero-kicker">Video editor &amp; AI video producer</p>
       <h1 class="name">Victory Idiake</h1>
-      <p class="lede">Short-form, long-form and event recaps, delivered in the formats each platform asks for.</p>
+      <p class="lede">Short-form, long-form and event recaps, plus AI-generated video, delivered in the formats each platform asks for.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#work">See the work</a>
         <a class="btn btn-ghost" href="#contact">Start a project</a>
       </div>
 
-      <div class="tl" id="tl" style="--ph: 62" role="img" aria-label="An editing timeline with two tracks, titles and video, with the playhead partway through a one-minute sequence.">
+      <div class="tl" id="tl" style="--ph: 62" role="img" aria-label="An editing timeline with two tracks, AI video and video editing, with the playhead partway through a one-minute sequence.">
         <div class="tl-top">
           <span class="tc" id="tc">00:00:37:04</span>
           <span class="tl-meta">24 fps · 1080p · 01:00 sequence</span>
@@ -60,11 +60,11 @@
             <span style="right: 0">01:00</span>
           </div>
 
-          <div class="tl-name">TEXT</div>
+          <div class="tl-name">AI</div>
           <div class="lane" style="--c: var(--c-ai)">
-            <div class="clip" style="--c: var(--c-ai); left: 6%; width: 24%">Captions</div>
-            <div class="clip" style="--c: var(--c-ai); left: 38%; width: 22%">Titles</div>
-            <div class="clip" style="--c: var(--c-ai); left: 68%; width: 26%">Lower thirds</div>
+            <div class="clip" style="--c: var(--c-ai); left: 6%; width: 24%">AI b-roll</div>
+            <div class="clip" style="--c: var(--c-ai); left: 38%; width: 22%">Product spot</div>
+            <div class="clip" style="--c: var(--c-ai); left: 68%; width: 26%">Upscale + cleanup</div>
           </div>
 
           <div class="tl-name">VIDEO</div>
@@ -87,15 +87,8 @@
       <div class="block-head">
         <div>
           <p class="eyebrow">Portfolio</p>
-          <h2>Watch the work</h2>
+          <h2>Watch the work, then pick your lane.</h2>
         </div>
-      </div>
-      <div class="filters wk-filters" id="wk-filters" role="group" aria-label="Filter videos by category">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
-        <button class="chip" type="button" data-filter="featured" aria-pressed="false">Featured</button>
-        <button class="chip" type="button" data-filter="short" aria-pressed="false">Short form</button>
-        <button class="chip" type="button" data-filter="long" aria-pressed="false">Long form</button>
-        <button class="chip" type="button" data-filter="podcast" aria-pressed="false">Podcasts</button>
       </div>
       <div class="showcase">
         <div class="pl-wrap">
@@ -111,18 +104,31 @@
             <button class="pl-btn" id="pl-play" type="button" aria-label="Pause"><svg id="pl-pause-ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><svg id="pl-play-ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" hidden><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button>
           </div>
           <div class="pl-meta">
-            <div class="pl-pills"><span class="pill n" id="pl-n">01 / 19</span><span class="pill" id="pl-kind">Short form</span></div>
+            <div class="pl-pills"><span class="pill n" id="pl-n">01 / 12</span><span class="pill" id="pl-kind">AI video</span></div>
             <h3 class="pl-title" id="pl-title">Loading</h3>
             <a class="pl-open" id="pl-open" href="#" target="_blank" rel="noopener">Watch the full video ↗</a>
           </div>
           <div class="pl-bar" aria-hidden="true"><i id="pl-prog"></i></div>
         </div>
         </div>
-        <aside class="pl-side"><div class="plist" id="plist" role="list" aria-label="All videos"></div></aside>
-      </div>
-      <div class="wk-more">
-        <a class="btn btn-primary" href="video-editing.html">See the full portfolio <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <span class="wk-note">Every video, with search and filters</span>
+        <div class="picks">
+        <a class="pick" href="ai-videos.html" style="--c: var(--c-ai)">
+          <span class="pick-thumbs" aria-hidden="true"><img src="assets/thumbs/07.jpg" alt="" loading="lazy"><img src="assets/thumbs/08.jpg" alt="" loading="lazy"><img src="assets/thumbs/09.jpg" alt="" loading="lazy"></span>
+          <span class="pick-body">
+            <span class="pick-kicker">Generated · 5 videos</span>
+            <span class="pick-title">AI Videos</span>
+            <span class="pick-cta">Click to see more AI videos <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </span>
+        </a>
+        <a class="pick" href="video-editing.html" style="--c: var(--c-video)">
+          <span class="pick-thumbs" aria-hidden="true"><img src="assets/thumbs/27.jpg" alt="" loading="lazy"><img src="assets/thumbs/26.jpg" alt="" loading="lazy"><img src="assets/thumbs/25.jpg" alt="" loading="lazy"></span>
+          <span class="pick-body">
+            <span class="pick-kicker">Edited · 19 videos</span>
+            <span class="pick-title">Video Editing</span>
+            <span class="pick-cta">Click to see more video editing <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </span>
+        </a>
+        </div>
       </div>
     </div>
   </section>
@@ -132,41 +138,32 @@
       <div class="block-head">
         <div>
           <p class="eyebrow">Services</p>
-          <h2>What I edit</h2>
+          <h2>What I take on</h2>
         </div>
-        <p class="svc-intro">Every format, cut for the platform it will be watched on. These are real clips from my work.</p>
       </div>
-      <div class="edit-list">
-        <article class="edit-row">
-          <div class="edit-vid"><div class="edit-frame" style="--ar:9 / 16"><video muted loop playsinline preload="none" poster="assets/thumbs/20.jpg" data-src="assets/clips/talking-head-captions.mp4" aria-label="Short-form example"></video><span class="edit-ar">9:16</span></div></div>
-          <div class="edit-text"><h3>Short-form</h3><p>Vertical videos with sharp hooks, word-by-word captions and clean cuts.</p></div>
-          <span class="edit-tag">Reels, TikTok, Shorts</span>
-        </article>
-        <article class="edit-row">
-          <div class="edit-vid"><div class="edit-frame" style="--ar:16 / 9"><video muted loop playsinline preload="none" poster="assets/thumbs/05.jpg" data-src="assets/clips/long-form-preview.mp4" aria-label="Long-form example"></video><span class="edit-ar">16:9</span></div></div>
-          <div class="edit-text"><h3>Long-form</h3><p>YouTube videos, interviews and explainers shaped into a clear story.</p></div>
-          <span class="edit-tag">YouTube, explainers</span>
-        </article>
-        <article class="edit-row">
-          <div class="edit-vid"><div class="edit-frame" style="--ar:16 / 9"><video muted loop playsinline preload="none" poster="assets/thumbs/25.jpg" data-src="assets/clips/youtube-podcast-trailer.mp4" aria-label="Podcasts example"></video><span class="edit-ar">16:9</span></div></div>
-          <div class="edit-text"><h3>Podcasts</h3><p>Trailers, clips and full episodes cut for pace, sound and attention.</p></div>
-          <span class="edit-tag">Trailers, episodes</span>
-        </article>
-        <article class="edit-row">
-          <div class="edit-vid"><div class="edit-frame" style="--ar:3 / 4"><video muted loop playsinline preload="none" poster="assets/thumbs/04.jpg" data-src="assets/clips/contentos-promo.mp4" aria-label="Promos and adverts example"></video><span class="edit-ar">3:4</span></div></div>
-          <div class="edit-text"><h3>Promos and adverts</h3><p>Product and brand promos with music, colour and a clear message.</p></div>
-          <span class="edit-tag">Brands, launches</span>
-        </article>
-        <article class="edit-row">
-          <div class="edit-vid"><div class="edit-frame" style="--ar:9 / 16"><video muted loop playsinline preload="none" poster="assets/thumbs/24.jpg" data-src="assets/clips/cash-motion-graphics-short.mp4" aria-label="Motion graphics example"></video><span class="edit-ar">9:16</span></div></div>
-          <div class="edit-text"><h3>Motion graphics</h3><p>Animated titles, icons and captions that explain an idea in seconds.</p></div>
-          <span class="edit-tag">Titles, explainers</span>
-        </article>
-        <article class="edit-row">
-          <div class="edit-vid"><div class="edit-frame" style="--ar:16 / 9"><video muted loop playsinline preload="none" poster="assets/thumbs/02.jpg" data-src="assets/clips/car-showcase-part-1.mp4" aria-label="Showcases example"></video><span class="edit-ar">16:9</span></div></div>
-          <div class="edit-text"><h3>Showcases</h3><p>Cars, real estate and events with speed ramps, grading and sound mixing.</p></div>
-          <span class="edit-tag">Cars, property, events</span>
-        </article>
+      <div class="services">
+        <div class="service" style="--c: var(--c-video)">
+          <span class="track-label">Video editing</span>
+          <h3>Edits for every platform</h3>
+          <p>Raw footage in, finished video out. Pacing, cuts, sound and colour handled in one pass.</p>
+          <ul>
+            <li>Reels, TikTok and Shorts in 9:16</li>
+            <li>YouTube and web video in 16:9</li>
+            <li>Captions and subtitles</li>
+            <li>Colour correction and audio cleanup</li>
+          </ul>
+        </div>
+        <div class="service" style="--c: var(--c-ai)">
+          <span class="track-label">AI video production</span>
+          <h3>AI shots, finished by hand</h3>
+          <p>AI-generated and AI-enhanced material, cut together with real footage into one consistent video.</p>
+          <ul>
+            <li>AI-generated b-roll and product shots</li>
+            <li>Upscaling and cleanup of existing footage</li>
+            <li>Concept and promo videos</li>
+            <li>Mixed AI and live-action edits</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -300,24 +297,10 @@
   </section>
 </main>
 
-<footer class="site-foot">
-  <div class="wrap foot-top">
-    <div class="foot-brand">
-      <p class="foot-name">Victory Idiake</p>
-      <p class="foot-tag">Video editor in Lagos, Nigeria. Working with brands and creators worldwide.</p>
-      <a class="foot-cta" href="#contact">Start a project <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
-    <nav class="foot-nav" aria-label="Footer">
-      <a href="#work">Portfolio</a>
-      <a href="#services">Services</a>
-      <a href="#process">Process</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-  <div class="wrap foot-base">
+<footer>
+  <div class="wrap foot">
     <span>© 2026 Victory Idiake</span>
-    <a href="#top">Back to top ↑</a>
+    <a href="#top">Back to top</a>
   </div>
 </footer>
 
@@ -362,12 +345,13 @@
      (muted until the visitor taps the sound button, because browsers block autoplay with sound).
      An item without a clip shows its thumbnail for a few seconds, so the section works before clips are added. */
   (function () {
-    var all = [
+    var items = [
   {
     "id": "27",
     "title": "Luxury Villa Showcase",
-    "cat": "short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/27.jpg",
+    "link": "assets/clips/luxury-villa-showcase.mp4",
     "clip": "assets/clips/luxury-villa-showcase.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
@@ -375,8 +359,9 @@
   {
     "id": "26",
     "title": "Real Estate Walkthrough with Speed Ramps",
-    "cat": "short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/26.jpg",
+    "link": "assets/clips/real-estate-walkthrough.mp4",
     "clip": "assets/clips/real-estate-walkthrough.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
@@ -384,8 +369,9 @@
   {
     "id": "25",
     "title": "YouTube Podcast Trailer",
-    "cat": "podcast",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/25.jpg",
+    "link": "assets/clips/youtube-podcast-trailer.mp4",
     "clip": "assets/clips/youtube-podcast-trailer.mp4",
     "ar": "16 / 9",
     "page": "video-editing.html"
@@ -393,8 +379,9 @@
   {
     "id": "24",
     "title": "Cash-Flow Motion Graphics Short",
-    "cat": "short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/24.jpg",
+    "link": "assets/clips/cash-motion-graphics-short.mp4",
     "clip": "assets/clips/cash-motion-graphics-short.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
@@ -402,8 +389,9 @@
   {
     "id": "23",
     "title": "Illustrated Motion Graphics Short",
-    "cat": "short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/23.jpg",
+    "link": "assets/clips/illustrated-motion-short.mp4",
     "clip": "assets/clips/illustrated-motion-short.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
@@ -411,8 +399,9 @@
   {
     "id": "22",
     "title": "Before & After: Real Estate Reel",
-    "cat": "short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/22.jpg",
+    "link": "assets/clips/before-after-real-estate.mp4",
     "clip": "assets/clips/before-after-real-estate.mp4",
     "ar": "16 / 9",
     "page": "video-editing.html"
@@ -420,8 +409,9 @@
   {
     "id": "21",
     "title": "YouTube Growth Short with Motion Captions",
-    "cat": "short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/21.jpg",
+    "link": "assets/clips/youtube-growth-short.mp4",
     "clip": "assets/clips/youtube-growth-short.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
@@ -429,8 +419,9 @@
   {
     "id": "20",
     "title": "Talking-Head Short with Dynamic Captions",
-    "cat": "short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/20.jpg",
+    "link": "assets/clips/talking-head-captions.mp4",
     "clip": "assets/clips/talking-head-captions.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
@@ -438,53 +429,79 @@
   {
     "id": "19",
     "title": "Arabic Talking-Head Edit with Cinematic B-Roll",
-    "cat": "short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/19.jpg",
+    "link": "assets/clips/arabic-talking-head.mp4",
     "clip": "assets/clips/arabic-talking-head.mp4",
-    "ar": "9 / 16",
-    "page": "video-editing.html"
-  },
-  {
-    "id": "18",
-    "title": "Motion Graphics Explainer Short",
-    "cat": "short",
-    "thumb": "assets/thumbs/18.jpg",
-    "clip": "assets/clips/motion-explainer-short.mp4",
-    "ar": "9 / 16",
-    "page": "video-editing.html"
-  },
-  {
-    "id": "17",
-    "title": "Talking-Head Reel with Captions",
-    "cat": "short",
-    "thumb": "assets/thumbs/17.jpg",
-    "clip": "assets/clips/talking-head-reel.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
   },
   {
     "id": "16",
     "title": "Lexus LC Car Showcase",
-    "cat": "featured short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/16.jpg",
+    "link": "assets/clips/lexus-lc-showcase.mp4",
     "clip": "assets/clips/lexus-lc-showcase.mp4",
+    "ar": "9 / 16",
+    "page": "video-editing.html"
+  },
+  {
+    "id": "17",
+    "title": "Talking-Head Reel with Captions",
+    "kind": "Video editing",
+    "thumb": "assets/thumbs/17.jpg",
+    "link": "assets/clips/talking-head-reel.mp4",
+    "clip": "assets/clips/talking-head-reel.mp4",
+    "ar": "9 / 16",
+    "page": "video-editing.html"
+  },
+  {
+    "id": "18",
+    "title": "Motion Graphics Explainer Short",
+    "kind": "Video editing",
+    "thumb": "assets/thumbs/18.jpg",
+    "link": "assets/clips/motion-explainer-short.mp4",
+    "clip": "assets/clips/motion-explainer-short.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
   },
   {
     "id": "15",
     "title": "Who Edited This? Editing Promo",
-    "cat": "featured short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/15.jpg",
+    "link": "assets/clips/who-edited-this.mp4",
     "clip": "assets/clips/who-edited-this.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
   },
   {
+    "id": "05",
+    "title": "Boron for Crops: Long-Form Explainer",
+    "kind": "Video editing",
+    "thumb": "assets/thumbs/05.jpg",
+    "link": "assets/clips/long-form-preview.mp4",
+    "clip": "assets/clips/long-form-preview.mp4",
+    "ar": "16 / 9",
+    "page": "video-editing.html"
+  },
+  {
+    "id": "07",
+    "title": "AI UGC Video",
+    "kind": "AI video",
+    "thumb": "assets/thumbs/07.jpg",
+    "link": "assets/clips/ai-ugc-video.mp4",
+    "clip": "assets/clips/ai-ugc-video.mp4",
+    "ar": "9 / 16",
+    "page": "ai-videos.html"
+  },
+  {
     "id": "02",
     "title": "Car Showcase, Part 1",
-    "cat": "featured short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/02.jpg",
+    "link": "assets/clips/car-showcase-part-1.mp4",
     "clip": "assets/clips/car-showcase-part-1.mp4",
     "ar": "16 / 9",
     "page": "video-editing.html"
@@ -492,8 +509,9 @@
   {
     "id": "03",
     "title": "Car Showcase, Part 2",
-    "cat": "featured short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/03.jpg",
+    "link": "assets/clips/car-showcase-part-2.mp4",
     "clip": "assets/clips/car-showcase-part-2.mp4",
     "ar": "16 / 9",
     "page": "video-editing.html"
@@ -501,41 +519,74 @@
   {
     "id": "04",
     "title": "ContentOS Promo",
-    "cat": "featured short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/04.jpg",
+    "link": "assets/clips/contentos-promo.mp4",
     "clip": "assets/clips/contentos-promo.mp4",
     "ar": "3 / 4",
     "page": "video-editing.html"
   },
   {
-    "id": "05",
-    "title": "Boron for Crops: Long-Form Explainer",
-    "cat": "long",
-    "thumb": "assets/thumbs/05.jpg",
-    "clip": "assets/clips/long-form-preview.mp4",
-    "ar": "16 / 9",
-    "page": "video-editing.html"
+    "id": "11",
+    "title": "Heart to Heart: AI Podcast Video",
+    "kind": "AI video",
+    "thumb": "assets/thumbs/11.jpg",
+    "link": "assets/clips/ai-podcast-heart-to-heart.mp4",
+    "clip": "assets/clips/ai-podcast-heart-to-heart.mp4",
+    "ar": "9 / 16",
+    "page": "ai-videos.html"
   },
   {
     "id": "13",
     "title": "Podcast Video Edit",
-    "cat": "podcast short",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/13.jpg",
+    "link": "assets/clips/podcast-video-edit.mp4",
     "clip": "assets/clips/podcast-video-edit.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
   },
   {
+    "id": "09",
+    "title": "AI Jewelry Showcase",
+    "kind": "AI video",
+    "thumb": "assets/thumbs/09.jpg",
+    "link": "assets/clips/ai-jewelry-showcase.mp4",
+    "clip": "assets/clips/ai-jewelry-showcase.mp4",
+    "ar": "9 / 16",
+    "page": "ai-videos.html"
+  },
+  {
+    "id": "08",
+    "title": "AI UGC: Samsung vs iPhone",
+    "kind": "AI video",
+    "thumb": "assets/thumbs/08.jpg",
+    "link": "assets/clips/ai-ugc-samsung-vs-iphone.mp4",
+    "clip": "assets/clips/ai-ugc-samsung-vs-iphone.mp4",
+    "ar": "16 / 9",
+    "page": "ai-videos.html"
+  },
+  {
     "id": "14",
     "title": "Ranch Podcast Video",
-    "cat": "podcast",
+    "kind": "Video editing",
     "thumb": "assets/thumbs/14.jpg",
+    "link": "assets/clips/ranch-podcast-video.mp4",
     "clip": "assets/clips/ranch-podcast-video.mp4",
     "ar": "9 / 16",
     "page": "video-editing.html"
+  },
+  {
+    "id": "12",
+    "title": "AI Podcast Video: The 99% Quit Here",
+    "kind": "AI video",
+    "thumb": "assets/thumbs/12.jpg",
+    "link": "assets/clips/ai-podcast-99-quit.mp4",
+    "clip": "assets/clips/ai-podcast-99-quit.mp4",
+    "ar": "9 / 16",
+    "page": "ai-videos.html"
   }
 ];
-    var items = all.slice();
     var box = document.getElementById('player');
     if (!box || !items.length) return;
     var $ = function (id) { return document.getElementById(id); };
@@ -569,11 +620,10 @@
     function go(i) {
       idx = (i + n) % n;
       var it = items[idx];
-      markActive();
       stopTimer();
       fg.src = it.thumb; bg.src = it.thumb; fg.alt = it.title;
       $('pl-n').textContent = pad(idx + 1) + ' / ' + pad(n);
-      $('pl-kind').textContent = labelOf(it);
+      $('pl-kind').textContent = it.kind;
       $('pl-title').textContent = it.title;
       var po = $('pl-open');
       if (it.clip) { po.href = it.page; po.removeAttribute('target'); po.textContent = 'See it in the portfolio →'; }
@@ -627,41 +677,6 @@
       else if (playing && visible) { if (items[idx].clip && !vid.hidden) vid.play().catch(function () {}); else startTimer(); }
     });
     if (reduce) { $('pl-pause-ic').hidden = true; $('pl-play-ic').hidden = false; playBtn.setAttribute('aria-label', 'Play'); }
-
-    function labelOf(it) { return /podcast/.test(it.cat) ? 'Podcast' : /long/.test(it.cat) ? 'Long form' : 'Short form'; }
-    var plist = $('plist');
-    function buildList() {
-      plist.innerHTML = '';
-      items.forEach(function (it, i) {
-        var b = document.createElement('button');
-        b.type = 'button'; b.className = 'pli'; b.setAttribute('role', 'listitem'); b.setAttribute('data-i', i);
-        var im = document.createElement('img'); im.src = it.thumb; im.alt = ''; im.loading = 'lazy';
-        var sp = document.createElement('span'); sp.textContent = it.title;
-        b.appendChild(im); b.appendChild(sp);
-        b.addEventListener('click', function () { go(i); if (!playing) setPlaying(true); });
-        plist.appendChild(b);
-      });
-    }
-    function markActive() {
-      var kids = plist.children, act = null;
-      for (var k = 0; k < kids.length; k++) { var on = k === idx; kids[k].classList.toggle('on', on); if (on) { kids[k].setAttribute('aria-current', 'true'); act = kids[k]; } else kids[k].removeAttribute('aria-current'); }
-      if (act) {
-        var horiz = plist.scrollWidth > plist.clientWidth + 4 && plist.scrollHeight <= plist.clientHeight + 4;
-        if (horiz) plist.scrollTo({ left: act.offsetLeft - 12, behavior: 'smooth' });
-        else plist.scrollTo({ top: act.offsetTop - 8, behavior: 'smooth' });
-      }
-    }
-    var chips = document.querySelectorAll('#wk-filters .chip');
-    chips.forEach(function (c) {
-      c.addEventListener('click', function () {
-        var f = c.getAttribute('data-filter');
-        chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
-        items = f === 'all' ? all.slice() : all.filter(function (it) { return it.cat.split(' ').indexOf(f) !== -1; });
-        if (!items.length) items = all.slice();
-        n = items.length; buildList(); go(0);
-      });
-    });
-    buildList();
     go(0);
   })();
 
@@ -832,21 +847,6 @@
     }
     requestAnimationFrame(frame);
   }
-})();
-</script>
-
-<script>
-(function(){
-  var vs=[].slice.call(document.querySelectorAll('.edit-frame video'));
-  if(!vs.length) return;
-  var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(calm||!('IntersectionObserver' in window)) return;
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){
-    var v=e.target;
-    if(e.isIntersecting){ if(!v.src){v.src=v.getAttribute('data-src');} var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
-    else { v.pause(); }
-  });},{threshold:0.35});
-  vs.forEach(function(v){io.observe(v);});
 })();
 </script>
 </body>
