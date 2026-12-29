@@ -462,3 +462,41 @@
   .bk-send { height: 56px; border: 0; border-radius: 999px; font: 700 1rem var(--font-body); color: var(--on-accent); background: linear-gradient(135deg, #E9B83E, #A8752A); box-shadow: 0 10px 30px color-mix(in srgb, var(--accent) 22%, transparent); cursor: pointer; }
   .bk-send:hover { filter: brightness(1.07); }
   @media (min-width: 900px) { .bk-grid { grid-template-columns: 1fr 1.1fr 1fr; align-items: stretch; } .bk-card { padding: 30px; } }
+
+  /* ===== Contact band + footer on dark green (#0E2B22) ===== */
+  :root { --gr: #0E2B22; --gr2: #143A2D; --gr-line: rgba(214,170,70,0.28); --gold1: #E7B52F; --gold2: #A8742A; }
+  main > section.block h2, .page-title { color: #0E2B22; -webkit-text-fill-color: #0E2B22; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) main > section.block h2, :root:not([data-theme="light"]) .page-title { color: #8FE0BE; -webkit-text-fill-color: #8FE0BE; } }
+  :root[data-theme="dark"] main > section.block h2, :root[data-theme="dark"] .page-title { color: #8FE0BE; -webkit-text-fill-color: #8FE0BE; }
+  .contact-band { background: var(--gr); color: #F3EFE6; padding: clamp(56px, 8vw, 96px) 0; border-top: 1px solid var(--gr-line); }
+  .brief-card { display: grid; grid-template-columns: 1fr; border: 1px solid var(--gr-line); border-radius: 28px; overflow: hidden; background: var(--gr); }
+  .bc-info { background: var(--gr2); padding: clamp(28px, 4vw, 52px); }
+  .bc-eyebrow { display: flex; align-items: center; gap: 10px; font: 500 0.82rem var(--font-mono); letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold1); margin: 0 0 18px; }
+  .contact-band .bc-info h2 { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.04; color: #F7F2E8; -webkit-text-fill-color: #F7F2E8; background: none; margin: 0 0 18px; }
+  .bc-lead { color: rgba(243,239,230,0.85); font-size: 1.08rem; line-height: 1.6; max-width: 34ch; margin: 0 0 26px; }
+  .bc-facts { display: grid; gap: 16px; margin: 0; }
+  .bc-facts dt { font: 400 0.75rem var(--font-mono); letter-spacing: 0.1em; text-transform: uppercase; color: rgba(243,239,230,0.6); }
+  .bc-facts dd { margin: 4px 0 0; font-weight: 600; font-size: 1.02rem; color: #F7F2E8; overflow-wrap: anywhere; }
+  .bc-facts a { color: #F7F2E8; text-decoration: none; border-bottom: 1px solid var(--gr-line); }
+  .bc-facts a:hover { border-color: var(--gold1); }
+  .bc-form { padding: clamp(28px, 4vw, 52px); display: grid; gap: 16px; align-content: start; }
+  .bc-two { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .bc-form input, .bc-form textarea { width: 100%; background: var(--gr2); border: 1px solid var(--gr-line); color: #F7F2E8; border-radius: 18px; padding: 18px 20px; font: 400 1.02rem var(--font-body); }
+  .bc-form textarea { min-height: 190px; resize: vertical; }
+  .bc-form input::placeholder, .bc-form textarea::placeholder { color: rgba(243,239,230,0.5); }
+  .bc-form input:focus, .bc-form textarea:focus { outline: 2px solid var(--gold1); outline-offset: 1px; }
+  .bc-form .bf-msg { color: rgba(243,239,230,0.85); margin: 0; min-height: 0; }
+  .bc-form .bf-msg.err { color: #FFB4A8; }
+  .bc-form .bf-msg.ok { color: #9BE8BE; }
+  .bc-send { justify-self: start; border: 0; cursor: pointer; padding: 16px 30px; border-radius: 16px; font: 700 1.05rem var(--font-body); color: #1A1200; background: linear-gradient(135deg, var(--gold1), var(--gold2)); }
+  .bc-send:hover { filter: brightness(1.08); }
+  @media (min-width: 900px) { .brief-card { grid-template-columns: 5fr 7fr; } .bc-two { grid-template-columns: 1fr 1fr; } }
+  footer.site-foot { margin: 0; background: var(--gr); color: #F3EFE6; border-top: 1px solid var(--gr-line); }
+  .site-foot::before { display: none; }
+  .foot-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; padding-block: 26px; }
+  .foot-name { font-family: 'Great Vibes', 'Snell Roundhand', 'Brush Script MT', cursive; font-size: 2rem; color: #F7F2E8; text-shadow: none; }
+  .foot-nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+  .foot-nav a, .foot-copy a { color: rgba(243,239,230,0.85); text-decoration: none; }
+  .foot-nav a:hover, .foot-copy a:hover { color: var(--gold1); }
+  .foot-copy { font-size: 0.9rem; color: rgba(243,239,230,0.7); }
+  .hero-v::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(14,43,34,0.55), rgba(14,43,34,0.25) 45%, rgba(14,43,34,0.75)); pointer-events: none; }
